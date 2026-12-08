@@ -1,7 +1,7 @@
 {
   "schema": "open-music-taxonomy/taxonomy/0.1",
   "id": "open-music-taxonomy",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "language": "en",
   "genres": [
     {
@@ -222,6 +222,13 @@
       "status": "approved",
       "sonic_definition": "Metal that audibly moves beyond conventional Metal song forms through texture, development, and structural abstraction.",
       "join_next": "hyphen"
+    },
+    {
+      "id": "rock.psychedelic",
+      "label": "Psychedelic",
+      "genre": "rock",
+      "status": "approved",
+      "sonic_definition": "Rock built on the modal and drone-leaning organ and guitar textures, extended improvisation, and effects-coloured timbre (reverb, delay, phasing, tape manipulation, reversed or studio-treated sound) of late-1960s psychedelic Rock, where a hypnotic, altered-state atmosphere is carried by the sound itself. Progressive Rock — the progressive Trait on Rock — is defined instead by extended compositional development, structural variation, metric complexity, and nonstandard form; studio experimentation or long pieces alone do not make Psychedelic Rock progressive, and progressive suite-form development does not make a release Psychedelic Rock. Stoner Doom Metal — the stoner Trait on Metal with the Doom Type — is fuzz-heavy, repetitive-groove, slow and weighty Metal; psychedelic-derived riff colouring inside that Metal weight is Stoner Doom Metal, not this Rock Type. Post-Rock (rock.post) is defined by texture, development, and structural abstraction beyond conventional Rock song forms; a modal drone or effects-coloured texture rooted in the late-1960s psychedelic vocabulary is Psychedelic Rock."
     },
     {
       "id": "rock.post",

@@ -6,6 +6,28 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as described in `spec.md` §13.
 
+## [0.10.0] — 2026-12-08
+
+### Added
+
+- **Psychedelic** Type (`rock.psychedelic`, label `Psychedelic`, owned by `rock`) — canonical
+  render `Psychedelic Rock`, library folder `Rock/Psychedelic Rock`. Late-1960s-derived Rock
+  built on modal and drone-leaning organ and guitar textures, extended improvisation, and
+  effects-coloured timbre, with boundaries stated against Progressive Rock (the `progressive`
+  Trait on Rock), Stoner Doom Metal, and Post-Rock.
+- Four conformance cases (C095–C098): Psychedelic Rock, Progressive Rock, Progressive Psychedelic
+  Rock, and a rejected use of `rock.psychedelic` with Metal.
+- Reference album: The Doors *The Doors* (1967), Psychedelic Rock.
+
+### Notes
+
+- **Progressive Rock** is not a new atom. It remains the `progressive` Trait on Rock
+  (`genre: rock`, `traits: [progressive]`), canonical render `Progressive Rock`, library folder
+  `Rock/Progressive Rock`. C096 pins it.
+- The definition is sonic only (§3): the altered-state character is described through timbre and
+  form, not lyrical subject.
+- The validator's pinned corpus size moves from 94 to 98 cases.
+
 ## [0.9.0] — 2026-10-11
 
 ### Added
