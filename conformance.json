@@ -2,7 +2,7 @@
   "schema": "open-music-taxonomy/conformance/0.1",
   "taxonomy": {
     "id": "open-music-taxonomy",
-    "version": "0.9.0"
+    "version": "0.10.0"
   },
   "cases": [
     {
@@ -1597,6 +1597,75 @@
         "genre": "instrumental",
         "traits": [],
         "types": []
+      }
+    },
+    {
+      "id": "C095",
+      "name": "Psychedelic Rock",
+      "expected": "valid",
+      "display": "Psychedelic Rock",
+      "classification": {
+        "genre": "rock",
+        "traits": [],
+        "types": [
+          {
+            "id": "rock.psychedelic",
+            "priority": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "C096",
+      "name": "Progressive Rock",
+      "expected": "valid",
+      "display": "Progressive Rock",
+      "classification": {
+        "genre": "rock",
+        "traits": [
+          {
+            "id": "progressive",
+            "priority": 1
+          }
+        ],
+        "types": []
+      }
+    },
+    {
+      "id": "C097",
+      "name": "Progressive Psychedelic Rock",
+      "expected": "valid",
+      "display": "Progressive Psychedelic Rock",
+      "classification": {
+        "genre": "rock",
+        "traits": [
+          {
+            "id": "progressive",
+            "priority": 1
+          }
+        ],
+        "types": [
+          {
+            "id": "rock.psychedelic",
+            "priority": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "C098",
+      "name": "Rock Psychedelic Type used with Metal",
+      "expected": "invalid",
+      "expected_error": "type rock.psychedelic belongs to rock, not metal",
+      "classification": {
+        "genre": "metal",
+        "traits": [],
+        "types": [
+          {
+            "id": "rock.psychedelic",
+            "priority": 1
+          }
+        ]
       }
     }
   ],

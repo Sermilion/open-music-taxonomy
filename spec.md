@@ -1,6 +1,6 @@
 # Open Music Taxonomy Classification Specification
 
-Version: `0.9.0`
+Version: `0.10.0`
 
 Status: Released
 
@@ -337,6 +337,21 @@ progressive and djent music that library practice had been filing under Metalcor
 - Thall stays the Genre `thall`. Boundaries among Thall, Djent, Progressive Metal, and Metalcore
   are sonic and are stated on those atoms.
 
+### v0.10.0
+
+Additive only: the **Psychedelic** Type (`rock.psychedelic`, canonical render `Psychedelic Rock`,
+library folder `Rock/Psychedelic Rock`) is added as a Genre-owned Type of Rock, beside
+`rock.hard`, `rock.alternative`, `rock.gothic`, and `rock.post`. No existing classification is
+affected.
+
+- **Progressive Rock** is unchanged: it is the `progressive` Trait on Rock with no Type
+  (`genre: rock`, `traits: [progressive]`, C096). Extended compositional development, structural
+  variation, metric complexity, and nonstandard form define it.
+- A release may carry both (`Progressive Psychedelic Rock`, C097) only when each independently
+  satisfies its sonic definition, per §4.2.
+- **Stoner Doom Metal** (the `stoner` Trait on Metal with `metal.doom`) remains Metal; psychedelic
+  riff colouring inside that weight does not make it Psychedelic Rock.
+
 ## 14. Application profiles
 
 The base standard requires only Genre and permits Unknown. Applications MAY declare a named,
@@ -395,7 +410,7 @@ accepted under the license that already applies to the files being changed.
   "schema": "open-music-taxonomy/classification/0.1",
   "taxonomy": {
     "id": "open-music-taxonomy",
-    "version": "0.9.0"
+    "version": "0.10.0"
   },
   "scope": "album",
   "genre": "metal",

@@ -2,7 +2,7 @@
   "schema": "open-music-taxonomy/reference-albums/0.1",
   "taxonomy": {
     "id": "open-music-taxonomy",
-    "version": "0.9.0"
+    "version": "0.10.0"
   },
   "purpose": "Pilot corpus derived from locally owned releases. Album identities and sonic observations are public; audio files remain local and excluded from version control.",
   "albums": [
@@ -479,6 +479,40 @@
         {
           "display": "Instrumental",
           "reason": "Rejected. Instrumental is not a Genre or Trait. Classify the style that is actually played."
+        }
+      ]
+    },
+    {
+      "id": "the-doors-the-doors",
+      "artist": "The Doors",
+      "album": "The Doors",
+      "review_status": "accepted",
+      "display": "Psychedelic Rock",
+      "classification": {
+        "schema": "open-music-taxonomy/classification/0.1",
+        "taxonomy": {
+          "id": "open-music-taxonomy",
+          "version": "0.10.0"
+        },
+        "scope": "album",
+        "genre": "rock",
+        "traits": [],
+        "types": [
+          {
+            "id": "rock.psychedelic",
+            "priority": 1
+          }
+        ]
+      },
+      "sonic_rationale": "Modal, drone-leaning organ and guitar textures, blues-derived Rock song forms opened into extended improvisation (\"Light My Fire\", \"The End\"), and a hypnotic, altered-state atmosphere carried by the organ-led timbre and dynamic build-ups. The late-1960s psychedelic vocabulary leads; there is no progressive suite-form development as a defining focus and no Doom Metal weight.",
+      "disputed_alternatives": [
+        {
+          "display": "Progressive Rock",
+          "reason": "Extended improvisation appears, but the album is not organized around progressive compositional development, structural variation, or metric complexity. Psychedelic texture and atmosphere lead."
+        },
+        {
+          "display": "Rock",
+          "reason": "Technically valid but omits the release's defining modal, effects-coloured psychedelic character."
         }
       ]
     }
